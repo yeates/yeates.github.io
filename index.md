@@ -11,6 +11,11 @@ layout: homepage
 <div class="news-list" id="news-list">
 
 <div class="news-item">
+<div class="news-date">12/2026</div>
+<div class="news-content">I will serve as an Area Chair for ICCV 2027.</div>
+</div>
+
+<div class="news-item">
 <div class="news-date">10/2026</div>
 <div class="news-content"><a href="https://arxiv.org/abs/2504.08591">ZipIR</a>-powered Firefly Upscaler 2 is now in Adobe Photoshop Beta, with 6×/8× upscaling up to 67 MP (8192×8192)!</div>
 </div>
@@ -418,7 +423,7 @@ layout: homepage
 ## Services
 
 <table class="service-table">
-<tr><td class="service-key">Area Chair</td><td>ECCV 2026, CVPR 2027</td></tr>
+<tr><td class="service-key">Area Chair</td><td>ECCV 2026, CVPR 2027, ICCV 2027</td></tr>
 <tr><td class="service-key">Conference Reviewer</td><td>
 2026: CVPR <span class="venue-badge award">Outstanding Reviewer</span>, AAAI, NeurIPS<br>
 2025: CVPR, ICCV, ICLR, NeurIPS, AAAI, MM<br>

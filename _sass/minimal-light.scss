@@ -197,11 +197,11 @@ h2::after {
   color: var(--ink-2);
 }
 
-.news-list .news-item:nth-child(n+7) {
+.news-list .news-item:nth-child(n+8) {
   display: none;
 }
 
-.news-list.expanded .news-item:nth-child(n+6) {
+.news-list.expanded .news-item:nth-child(n+8) {
   display: grid;
 }
 
